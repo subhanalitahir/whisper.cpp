@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 import urllib.parse
 
+import utils.transport
+import utils.session
 SCRIPT_DIR = Path(__file__).parent.absolute()
 DIRECTORY = os.path.join(SCRIPT_DIR, "../build-em/bin")
 DIRECTORY = os.path.abspath(DIRECTORY)
